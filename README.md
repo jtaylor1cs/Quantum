@@ -17,5 +17,10 @@ See `PLAN.md` for the day-by-day plan and what is finished.
 source venv/bin/activate
 cd 01_qubit_simulator
 python qubit.py
+python measurement.py
+python gates.py
+python superposition.py
+python phase.py
+python rotations.py
 python -m unittest
 ```

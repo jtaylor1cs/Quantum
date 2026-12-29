@@ -5,11 +5,11 @@ One small step per day. A box is checked only when the code runs and its tests p
 ## Project 1: Qubit simulator (NumPy only)
 
 - [x] Dec 25: Represent one qubit, check it is valid, get its probabilities
-- [ ] Dec 26: Simulate measurement with repeated shots
-- [ ] Dec 27: X and Z gates as matrices
-- [ ] Dec 28: Hadamard gate and superposition
-- [ ] Dec 29: Phase, and why H-Z-H acts like X
-- [ ] Dec 30: Rotation gates (RX, RY, RZ)
+- [x] Dec 26: Simulate measurement with repeated shots
+- [x] Dec 27: X and Z gates as matrices
+- [x] Dec 28: Hadamard gate and superposition
+- [x] Dec 29: Phase, and why H-Z-H acts like X
+- [x] Dec 30: Rotation gates (RX, RY, RZ)
 - [ ] Dec 31: Two qubits with the tensor product
 - [ ] Jan 1: Apply a one-qubit gate inside a larger system
 - [ ] Jan 2: CNOT gate
